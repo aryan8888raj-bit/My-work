@@ -1,0 +1,640 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Aryan Raj — Full-Stack Product Engineer</title>
+<meta name="description" content="Aryan Raj — full-stack product engineer. I build and ship production software: Feesto, a food-delivery marketplace with four live apps, and APL Digital, a ten-vertical web platform." />
+<meta name="theme-color" content="#0B0B0D" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Aryan Raj — Full-Stack Product Engineer" />
+<meta property="og:description" content="I build and ship production software. Feesto — a four-app food-delivery marketplace. APL Digital — ten live web verticals in one platform." />
+<meta property="og:image" content="assets/img/og.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230B0B0D'/><text y='68' x='50' text-anchor='middle' font-size='58' font-family='Georgia,serif' font-weight='700' fill='%23FF5B29'>A</text></svg>" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="assets/css/main.css" />
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Aryan Raj",
+  "jobTitle": "Full-Stack Product Engineer",
+  "email": "aryan8888raj@gmail.com",
+  "address": { "@type": "PostalAddress", "addressRegion": "Bihar", "addressCountry": "IN" },
+  "knowsAbout": ["React Native","React","TypeScript","Supabase","PostgreSQL","Node.js","WebGL","Product Engineering"],
+  "worksFor": [
+    { "@type": "Organization", "name": "Feesto", "url": "https://feesto.app" },
+    { "@type": "Organization", "name": "APL Digital" }
+  ]
+}
+</script>
+</head>
+
+<body>
+
+<!-- ─────────────────────────  loader  ───────────────────────── -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <span class="loader__name">Aryan Raj</span>
+    <span class="loader__num" id="loaderNum">00</span>
+  </div>
+  <div class="loader__bar"><i id="loaderBar"></i></div>
+</div>
+
+<!-- ─────────────────────────  cursor  ───────────────────────── -->
+<div class="cursor" id="cursor" aria-hidden="true"><span id="cursorLabel"></span></div>
+
+<a class="skip" href="#work">Skip to work</a>
+
+<!-- ─────────────────────────  nav  ───────────────────────── -->
+<header class="nav" id="nav">
+  <a class="nav__mark" href="#top" aria-label="Aryan Raj — home">
+    <span class="nav__markglyph">A</span>
+    <span class="nav__markname">Aryan Raj</span>
+  </a>
+  <nav class="nav__links" aria-label="Primary">
+    <a href="#work">Work</a>
+    <a href="#studies">Case&nbsp;studies</a>
+    <a href="#stack">Stack</a>
+    <a href="#about">About</a>
+  </nav>
+  <a class="btn btn--sm" href="#contact" data-magnet>
+    <span>Get in touch</span>
+    <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M3 13L13 3M13 3H6M13 3v7" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+  <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu__links">
+    <a href="#work"><em>01</em> Work</a>
+    <a href="#studies"><em>02</em> Case studies</a>
+    <a href="#stack"><em>03</em> Stack</a>
+    <a href="#about"><em>04</em> About</a>
+    <a href="#contact"><em>05</em> Contact</a>
+  </nav>
+  <div class="menu__foot">
+    <a href="mailto:aryan8888raj@gmail.com">aryan8888raj@gmail.com</a>
+    <span>Bihar, India · IST</span>
+  </div>
+</div>
+
+<main id="top">
+
+<!-- ═════════════════════════  HERO  ═════════════════════════ -->
+<section class="hero">
+  <div class="hero__grid">
+
+    <div class="hero__lead">
+      <p class="eyebrow reveal">
+        <span class="dot"></span> Available for work — Bihar / Remote
+      </p>
+
+      <h1 class="hero__title">
+        <span class="line"><span>I build software</span></span>
+        <span class="line"><span>that <em>actually</em> ships.</span></span>
+      </h1>
+
+      <p class="hero__blurb reveal" data-d="1">
+        I'm <strong>Aryan Raj</strong> — a full-stack product engineer. I take products the whole
+        distance: schema and row-level security, payments and edge functions, native Android and
+        web from one codebase, then the design that makes people want to use it.
+      </p>
+
+      <div class="hero__cta reveal" data-d="2">
+        <a class="btn btn--solid" href="#work" data-magnet>
+          <span>See the work</span>
+          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 3v10M8 13l-4-4M8 13l4-4" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn" href="mailto:aryan8888raj@gmail.com" data-magnet><span>Email me</span></a>
+      </div>
+    </div>
+
+    <figure class="hero__portrait reveal" data-d="1">
+      <div class="portrait">
+        <img src="assets/img/aryan.jpg" alt="Portrait of Aryan Raj" width="900" height="900"
+             onerror="this.closest('.portrait').classList.add('portrait--empty')" />
+        <span class="portrait__fallback" aria-hidden="true">AR</span>
+      </div>
+      <figcaption class="portrait__cap">
+        <span>Aryan Raj</span>
+        <span>Full-stack product engineer</span>
+      </figcaption>
+    </figure>
+
+  </div>
+
+  <ul class="hero__stats">
+    <li class="reveal" data-d="0"><b data-count="4">0</b><span>production apps live</span></li>
+    <li class="reveal" data-d="1"><b data-count="10">0</b><span>web verticals shipped</span></li>
+    <li class="reveal" data-d="2"><b data-count="7">0</b><span>industries covered</span></li>
+    <li class="reveal" data-d="3"><b data-count="3">0</b><span>districts served by Feesto</span></li>
+  </ul>
+</section>
+
+<!-- ═════════════════════════  TICKER  ═════════════════════════ -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>React Native <i>◆</i> Supabase <i>◆</i> PostgreSQL &amp; RLS <i>◆</i> TypeScript <i>◆</i> Edge Functions <i>◆</i> Razorpay <i>◆</i> Expo <i>◆</i> React Three Fiber <i>◆</i> Next.js <i>◆</i> Vercel <i>◆</i> </span>
+    <span>React Native <i>◆</i> Supabase <i>◆</i> PostgreSQL &amp; RLS <i>◆</i> TypeScript <i>◆</i> Edge Functions <i>◆</i> Razorpay <i>◆</i> Expo <i>◆</i> React Three Fiber <i>◆</i> Next.js <i>◆</i> Vercel <i>◆</i> </span>
+  </div>
+</div>
+
+<!-- ═════════════════════════  WORK  ═════════════════════════ -->
+<section class="section work" id="work">
+  <header class="shead">
+    <span class="shead__n">01</span>
+    <h2 class="shead__t reveal">Selected work</h2>
+    <p class="shead__s reveal" data-d="1">Four things I built end to end. All of them are live.</p>
+  </header>
+
+  <ol class="projects">
+
+    <!-- ── Feesto ── -->
+    <li class="project reveal" data-accent="#FF5B29">
+      <div class="project__meta">
+        <span class="project__idx">01</span>
+        <span class="project__year">2025 — now</span>
+      </div>
+      <div class="project__body">
+        <h3 class="project__name">Feesto</h3>
+        <p class="project__role">Founder &amp; sole engineer · marketplace, 4 apps</p>
+        <p class="project__desc">
+          A food-delivery marketplace built for tier-4 towns the big platforms skip. Zero delivery
+          fee, zero platform fee, 5% restaurant commission against the 25–30% incumbents charge.
+          I built the whole thing: the Postgres schema and its security model, every edge function,
+          the customer, partner and rider apps, and the admin console that runs the business.
+        </p>
+        <ul class="tags">
+          <li>React Native</li><li>Expo</li><li>Supabase</li><li>PostgreSQL / RLS</li>
+          <li>Edge Functions</li><li>Razorpay</li><li>FCM</li><li>MSG91 OTP</li>
+        </ul>
+        <div class="project__links">
+          <a href="https://feesto.app" target="_blank" rel="noopener">feesto.app<svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M3 13L13 3M13 3H6M13 3v7" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a href="#cs-feesto">Read the case study</a>
+        </div>
+      </div>
+      <a class="project__thumb" href="https://feesto.app" target="_blank" rel="noopener" data-cursor="Visit">
+        <img src="assets/img/feesto.jpg" alt="Feesto customer app" loading="lazy"
+             onerror="this.closest('.project__thumb').classList.add('is-empty')" />
+        <span class="project__thumbfall" aria-hidden="true">
+          <b>Feesto</b><em>Food. Fair. Fast.</em>
+        </span>
+      </a>
+    </li>
+
+    <!-- ── APL Digital ── -->
+    <li class="project reveal" data-accent="#6C5CE7">
+      <div class="project__meta">
+        <span class="project__idx">02</span>
+        <span class="project__year">2026</span>
+      </div>
+      <div class="project__body">
+        <h3 class="project__name">APL Digital</h3>
+        <p class="project__role">Founder &amp; engineer · agency platform, 10 verticals</p>
+        <p class="project__desc">
+          One React application that serves ten complete, production-grade websites across seven
+          industries — each with its own brand, routing, data and theme. A registry-based
+          architecture means a new vertical is a folder drop, never a shared-file edit. Two of
+          them run real WebGL product viewers with rotatable 3D models.
+        </p>
+        <ul class="tags">
+          <li>React</li><li>Vite</li><li>Tailwind</li><li>React Three Fiber</li>
+          <li>Framer Motion</li><li>Supabase</li><li>Vercel</li>
+        </ul>
+        <div class="project__links">
+          <a href="#cs-apl">Read the case study</a>
+          <a href="#verticals">See all ten</a>
+        </div>
+      </div>
+      <a class="project__thumb" href="#cs-apl" data-cursor="Explore">
+        <img src="assets/img/apl.jpg" alt="APL Digital platform" loading="lazy"
+             onerror="this.closest('.project__thumb').classList.add('is-empty')" />
+        <span class="project__thumbfall" aria-hidden="true">
+          <b>APL Digital</b><em>Ten verticals, one platform</em>
+        </span>
+      </a>
+    </li>
+
+    <!-- ── Banka Gold ── -->
+    <li class="project reveal" data-accent="#D6A03C">
+      <div class="project__meta">
+        <span class="project__idx">03</span>
+        <span class="project__year">2026</span>
+      </div>
+      <div class="project__body">
+        <h3 class="project__name">Banka Gold</h3>
+        <p class="project__role">Design &amp; build · 3D brand site</p>
+        <p class="project__desc">
+          A heritage-rice brand from Banka, Bihar, told through a real-time 3D scene rather than
+          stock photography. Built with React Three Fiber on a Vite stack, with a role-based
+          control panel behind it so the client can run the site without touching code.
+        </p>
+        <ul class="tags"><li>React Three Fiber</li><li>Three.js</li><li>Vite</li><li>Vercel</li></ul>
+        <div class="project__links">
+          <a href="https://banka-gold-3d.vercel.app" target="_blank" rel="noopener">banka-gold-3d.vercel.app<svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true"><path d="M3 13L13 3M13 3H6M13 3v7" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        </div>
+      </div>
+      <a class="project__thumb" href="https://banka-gold-3d.vercel.app" target="_blank" rel="noopener" data-cursor="Visit">
+        <img src="assets/img/banka.jpg" alt="Banka Gold 3D site" loading="lazy"
+             onerror="this.closest('.project__thumb').classList.add('is-empty')" />
+        <span class="project__thumbfall" aria-hidden="true">
+          <b>Banka Gold</b><em>Heritage rice, in 3D</em>
+        </span>
+      </a>
+    </li>
+
+    <!-- ── Katihar Supplement Point ── -->
+    <li class="project reveal" data-accent="#12B981">
+      <div class="project__meta">
+        <span class="project__idx">04</span>
+        <span class="project__year">2026</span>
+      </div>
+      <div class="project__body">
+        <h3 class="project__name">Katihar Supplement Point</h3>
+        <p class="project__role">Art direction &amp; build · local commerce</p>
+        <p class="project__desc">
+          Katihar's only supplement store had a product catalogue trapped in a PDF. I cropped
+          thirty real product shots out of it and built them an art-directed storefront that
+          reads as a national brand — because looking small is what was costing them customers.
+        </p>
+        <ul class="tags"><li>React</li><li>Tailwind</li><li>Real product photography</li></ul>
+      </div>
+      <div class="project__thumb is-empty" data-cursor="">
+        <span class="project__thumbfall" aria-hidden="true">
+          <b>Supplement Point</b><em>Katihar, Bihar</em>
+        </span>
+      </div>
+    </li>
+
+  </ol>
+</section>
+
+<!-- ═════════════════════════  CASE STUDIES  ═════════════════════════ -->
+<section class="section studies" id="studies">
+  <header class="shead">
+    <span class="shead__n">02</span>
+    <h2 class="shead__t reveal">Case studies</h2>
+    <p class="shead__s reveal" data-d="1">The decisions behind the two big ones.</p>
+  </header>
+
+  <!-- ── Feesto case study ── -->
+  <article class="cs" id="cs-feesto">
+    <div class="cs__head reveal">
+      <h3>Feesto</h3>
+      <p class="cs__tag">Four-app marketplace · Bihar &amp; Jharkhand</p>
+    </div>
+
+    <div class="cs__cols">
+      <div class="cs__col reveal">
+        <h4>The problem</h4>
+        <p>
+          Delivery platforms don't serve tier-4 towns. The unit economics don't work for them: no
+          rider fleet, low order density, thin margins. So restaurants in places like Sahebganj and
+          Mahagama have no way to take online orders, and customers have no way to place them.
+        </p>
+      </div>
+      <div class="cs__col reveal" data-d="1">
+        <h4>The bet</h4>
+        <p>
+          Don't run a fleet. Restaurants already have delivery staff — let them use it. That single
+          decision removes the largest cost line, which is what makes zero delivery fee, zero
+          platform fee and a 5% commission arithmetically possible instead of a marketing promise.
+        </p>
+      </div>
+      <div class="cs__col reveal" data-d="2">
+        <h4>What I built</h4>
+        <p>
+          Four applications on one Supabase backend: a customer app, a partner app for restaurant
+          owners, a rider app, and an admin console. Android and web ship from the same React
+          Native codebase.
+        </p>
+      </div>
+    </div>
+
+    <ul class="apps">
+      <li class="app reveal">
+        <span class="app__k">App 01</span>
+        <h5>Customer</h5>
+        <p>
+          Pincode-based serviceability, live menus, cart, and three fulfilment paths — delivery,
+          dine-in and takeaway — each with its own pricing, status vocabulary and payment flow.
+          Dine-in adds a proximity check and a table number so the kitchen knows where to serve.
+          Razorpay on web, COD on native, ratings and reviews, and push notifications gated behind
+          a blocking onboarding step so no order goes unseen.
+        </p>
+        <ul class="tags"><li>Expo</li><li>Web + Android</li><li>Razorpay</li><li>FCM</li><li>i18n</li></ul>
+      </li>
+      <li class="app reveal" data-d="1">
+        <span class="app__k">App 02</span>
+        <h5>Partner</h5>
+        <p>
+          What a restaurant owner actually runs their day on: incoming orders with sound, menu and
+          category management, per-restaurant delivery fees and free-delivery thresholds, rider
+          assignment, open/close toggling with an auto-close cron, revenue and commission views,
+          and a Razorpay-backed subscription paywall that unlocks the account the moment the
+          payment webhook lands.
+        </p>
+        <ul class="tags"><li>React Native</li><li>Web portal</li><li>Realtime</li><li>Razorpay</li></ul>
+      </li>
+      <li class="app reveal" data-d="2">
+        <span class="app__k">App 03</span>
+        <h5>Rider</h5>
+        <p>
+          A dual-portal app for delivery staff: pick up assigned orders, move them through the
+          status machine, and collect cash-on-delivery online by showing the customer a QR code —
+          so the money is reconciled the second it's taken, not at the end of a shift.
+        </p>
+        <ul class="tags"><li>React Native</li><li>QR collection</li><li>Status machine</li></ul>
+      </li>
+      <li class="app reveal" data-d="3">
+        <span class="app__k">App 04</span>
+        <h5>Admin console</h5>
+        <p>
+          The operational spine: a customer-360 view with reasoned refunds, live commission and
+          net-revenue analytics computed from delivered orders, a restaurant-leads pipeline, CSV
+          exports, push campaigns, and an append-only audit log over every privileged action.
+        </p>
+        <ul class="tags"><li>Next.js</li><li>Analytics</li><li>Audit log</li><li>CSV export</li></ul>
+      </li>
+    </ul>
+
+    <div class="cs__deep reveal">
+      <h4>Engineering worth calling out</h4>
+      <div class="deep">
+        <div class="deep__item">
+          <b>Every order write goes through an edge function.</b>
+          <p>
+            The <code>authenticated</code> role holds no <code>UPDATE</code> grant on the orders
+            table at all — only read policies. Placing, accepting, assigning, cancelling and
+            marking-paid are each a server-side function with its own authorisation gate. A
+            compromised client can't rewrite an order's total, and there's no path where it could.
+          </p>
+        </div>
+        <div class="deep__item">
+          <b>I red-teamed my own database.</b>
+          <p>
+            An authorised pentest of the production schema turned up a privilege-escalation path
+            where an anonymous caller could invoke arbitrary edge functions. I revoked the
+            execute grant, put an explicit allowlist in front of it, reset every grant to least
+            privilege, and locked down the OTP, email-log and payout tables. The advisor board
+            came back clean.
+          </p>
+        </div>
+        <div class="deep__item">
+          <b>Sessions that don't fight each other.</b>
+          <p>
+            Phone-OTP auth over MSG91, with sessions minted from a stable deterministic password
+            so signing in on a second device doesn't silently revoke the first. That one detail
+            ended a run of "session expired" reports that had nothing to do with expiry.
+          </p>
+        </div>
+        <div class="deep__item">
+          <b>Realtime, with a fallback that assumes realtime fails.</b>
+          <p>
+            The partner dashboard subscribes to a realtime channel for incoming orders. On web
+            those websockets drop silently, so the same screen also runs a 20-second foreground
+            poll and a channel heartbeat. Owners stopped seeing stale orders; the database had
+            been right the whole time.
+          </p>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- ── APL case study ── -->
+  <article class="cs cs--alt" id="cs-apl">
+    <div class="cs__head reveal">
+      <h3>APL Digital</h3>
+      <p class="cs__tag">Ten verticals · seven industries · one codebase</p>
+    </div>
+
+    <div class="cs__cols">
+      <div class="cs__col reveal">
+        <h4>The problem</h4>
+        <p>
+          Selling web work to a local business with a slide deck doesn't land. They can't picture
+          it. What lands is a working site in their own industry that they can click through on
+          their phone while you're sitting across from them.
+        </p>
+      </div>
+      <div class="cs__col reveal" data-d="1">
+        <h4>The approach</h4>
+        <p>
+          Build ten of them. Not mockups — real routing, real data, real carts and booking flows.
+          A registry auto-discovers any folder under <code>verticals/</code> that exports a config,
+          so adding a vertical never means editing a shared file, and many can be built in parallel.
+        </p>
+      </div>
+      <div class="cs__col reveal" data-d="2">
+        <h4>The result</h4>
+        <p>
+          Seventy-plus pages across seven industries, all live, all functional — plus an internal
+          agency OS behind it running clients, projects, GST invoicing and P&amp;L.
+        </p>
+      </div>
+    </div>
+
+    <div class="verticals" id="verticals">
+      <h4 class="reveal">The ten</h4>
+      <ul class="vgrid">
+        <li class="v reveal" style="--v:#6C5CE7"><b>Drape</b><span>Apparel</span><em>Considered clothing, shown in real 3D</em></li>
+        <li class="v reveal" data-d="1" style="--v:#2E90FA"><b>Kinetic</b><span>Footwear</span><em>High-performance shoes with rotatable GLB models</em></li>
+        <li class="v reveal" data-d="2" style="--v:#E8703A"><b>Onyx &amp; Coral</b><span>E-commerce</span><em>Premium groceries, home goods and gifts</em></li>
+        <li class="v reveal" data-d="3" style="--v:#12B981"><b>Meridian Health</b><span>Healthcare</span><em>Multi-specialty hospital with doctor booking</em></li>
+        <li class="v reveal" style="--v:#0EA5E9"><b>Nestora</b><span>Real estate</span><em>Residential listings across Indian cities</em></li>
+        <li class="v reveal" data-d="1" style="--v:#F59E0B"><b>BrightMinds</b><span>Education</span><em>Course marketplace with syllabi and faculty</em></li>
+        <li class="v reveal" data-d="2" style="--v:#EF4444"><b>Pulse Fitness</b><span>Fitness</span><em>Class schedules, trainers and memberships</em></li>
+        <li class="v reveal" data-d="3" style="--v:#EC4899"><b>Aura Salon &amp; Spa</b><span>Beauty</span><em>Service menu, stylists and booking</em></li>
+        <li class="v reveal" style="--v:#DC2626"><b>Saffron Table</b><span>Restaurant</span><em>Fine dining with menu, ordering and reservations</em></li>
+        <li class="v reveal" data-d="1" style="--v:#A855F7"><b>Grand Celebration</b><span>Events</span><em>Wedding venues, packages and bookings</em></li>
+      </ul>
+    </div>
+
+    <div class="cs__deep reveal">
+      <h4>Engineering worth calling out</h4>
+      <div class="deep">
+        <div class="deep__item">
+          <b>Real 3D, not a spinning GIF.</b>
+          <p>
+            Kinetic and Drape load actual GLB models into React Three Fiber. Colourways drive the
+            model's material variants live, so picking a swatch re-tints the product you're looking
+            at. Getting it to size correctly meant a runtime auto-fit behind a measure-gate —
+            R3F will happily render a model at the wrong scale before the canvas knows its own size.
+          </p>
+        </div>
+        <div class="deep__item">
+          <b>A 1.65 MB entry chunk, cut to 250 KB.</b>
+          <p>
+            Eager registry imports and static page imports were pinning Three.js and Recharts into
+            the entry bundle — every visitor downloaded a 3D engine to read a menu. Lazy page
+            imports plus dropping both out of <code>manualChunks</code> made them async-only. The
+            site got fast everywhere, not just on the pages that needed them.
+          </p>
+        </div>
+        <div class="deep__item">
+          <b>Adapt the aesthetic, don't copy the layout.</b>
+          <p>
+            An early pass rebuilt a reference design literally and it was hollow — beautiful
+            sections wrapped around nothing. I rebuilt Meridian and Drape from their own real data,
+            with every link going somewhere. The lesson stuck: borrow the craft, never the content.
+          </p>
+        </div>
+        <div class="deep__item">
+          <b>An agency OS underneath.</b>
+          <p>
+            Behind the demos sits the part that actually runs a business: a department-aware CRM
+            with per-role tool workspaces, a clients spine with 360 views, a projects board, GST
+            invoicing with contracts and UPI payment links, P&amp;L reporting, and an in-app admin
+            copilot built on a tool registry with a mock backend for development.
+          </p>
+        </div>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ═════════════════════════  STACK  ═════════════════════════ -->
+<section class="section stack" id="stack">
+  <header class="shead">
+    <span class="shead__n">03</span>
+    <h2 class="shead__t reveal">What I work with</h2>
+    <p class="shead__s reveal" data-d="1">Things I've shipped production code in — not a list of tutorials I've watched.</p>
+  </header>
+
+  <div class="sgrid">
+    <div class="sgroup reveal">
+      <h3>Product &amp; frontend</h3>
+      <ul>
+        <li>React</li><li>React Native</li><li>Expo</li><li>Next.js</li>
+        <li>TypeScript</li><li>Vite</li><li>Tailwind CSS</li><li>Framer Motion</li>
+      </ul>
+    </div>
+    <div class="sgroup reveal" data-d="1">
+      <h3>Backend &amp; data</h3>
+      <ul>
+        <li>PostgreSQL</li><li>Supabase</li><li>Row-level security</li><li>Edge Functions</li>
+        <li>Deno</li><li>Node.js</li><li>Realtime / websockets</li><li>SQL migrations</li>
+      </ul>
+    </div>
+    <div class="sgroup reveal" data-d="2">
+      <h3>Payments &amp; integrations</h3>
+      <ul>
+        <li>Razorpay</li><li>Payment webhooks</li><li>MSG91 OTP</li><li>Firebase Cloud Messaging</li>
+        <li>Geocoding</li><li>Cron jobs</li>
+      </ul>
+    </div>
+    <div class="sgroup reveal" data-d="3">
+      <h3>3D &amp; visual</h3>
+      <ul>
+        <li>Three.js</li><li>React Three Fiber</li><li>drei</li><li>GLB / glTF</li>
+        <li>WebGL performance</li><li>Design systems</li>
+      </ul>
+    </div>
+    <div class="sgroup reveal">
+      <h3>Ship &amp; operate</h3>
+      <ul>
+        <li>Vercel</li><li>EAS Build</li><li>Play Store releases</li><li>CI-less release flow</li>
+        <li>Bundle analysis</li><li>SEO &amp; schema markup</li>
+      </ul>
+    </div>
+    <div class="sgroup reveal" data-d="1">
+      <h3>Practice</h3>
+      <ul>
+        <li>Security review</li><li>Threat modelling</li><li>Multi-agent workflows</li>
+        <li>Accessibility</li><li>Technical writing</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════  ABOUT  ═════════════════════════ -->
+<section class="section about" id="about">
+  <header class="shead">
+    <span class="shead__n">04</span>
+    <h2 class="shead__t reveal">About</h2>
+  </header>
+
+  <div class="about__grid">
+    <figure class="about__photo reveal">
+      <div class="portrait portrait--sq">
+        <img src="assets/img/aryan.jpg" alt="Aryan Raj" loading="lazy" width="900" height="900"
+             onerror="this.closest('.portrait').classList.add('portrait--empty')" />
+        <span class="portrait__fallback" aria-hidden="true">AR</span>
+      </div>
+    </figure>
+
+    <div class="about__text reveal" data-d="1">
+      <p class="about__big">
+        I'd rather ship one thing that real people use than ten that only exist in a repo.
+      </p>
+      <p>
+        Most of what I know came from Feesto. Building a marketplace for towns nobody else serves
+        meant learning the unglamorous half of software — why a webhook needs idempotency, why a
+        realtime channel needs a poll behind it, what a row-level security policy actually
+        guarantees and what it quietly doesn't. Every one of those lessons arrived as a bug report
+        from someone trying to buy dinner.
+      </p>
+      <p>
+        I care about the seam between engineering and design, because that's where products get
+        good or get abandoned. A correct order flow with a confusing checkout is a broken order
+        flow. So I do both, and I'd rather delete a feature than defend one.
+      </p>
+      <p>
+        I'm based in Bihar and I build for it. The tier-4 towns that get written off as too small
+        to serve are the ones I'm most interested in getting right.
+      </p>
+
+      <dl class="facts">
+        <div><dt>Based in</dt><dd>Bihar, India · IST (UTC+5:30)</dd></div>
+        <div><dt>Working on</dt><dd>Feesto · APL Digital</dd></div>
+        <div><dt>Open to</dt><dd>Full-time roles, contract, freelance</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════════════════════  CONTACT  ═════════════════════════ -->
+<section class="section contact" id="contact">
+  <div class="contact__inner">
+    <p class="eyebrow reveal"><span class="dot"></span> Currently taking on new work</p>
+    <h2 class="contact__title reveal" data-d="1">
+      Let's build<br /><em>something real.</em>
+    </h2>
+    <p class="contact__sub reveal" data-d="2">
+      Tell me what you're trying to make. If I'm the right person for it I'll say so, and if I'm
+      not I'll usually know who is.
+    </p>
+    <a class="mailto reveal" data-d="3" href="mailto:aryan8888raj@gmail.com" data-cursor="Say hi">
+      aryan8888raj@gmail.com
+    </a>
+    <div class="contact__links reveal" data-d="4">
+      <a href="https://github.com/shajith23" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://feesto.app" target="_blank" rel="noopener">Feesto</a>
+      <a href="#top">Back to top</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <span>© <span id="yr">2026</span> Aryan Raj</span>
+  <span>Built from scratch — no template.</span>
+</footer>
+
+<button class="totop" id="totop" aria-label="Back to top">
+  <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M8 13V3M8 3L4 7M8 3l4 4" stroke="currentColor" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
